@@ -2,11 +2,28 @@
 
 The screens around a match: title → menu → solo, create a room, join (LAN rooms or an address) or a Steam room → lobby (names, ready, one lobby choice, chat) → loading → match (chat, pause) → results → back to the lobby. On a disconnect or a refused connection, a notice explains why and returns to the menu.
 
-- Version 0.1.0, engine 0.9, requires the engine modules `game`, `ui`, `loc` 0.2, `settings`, `input`, `session`
+- Version 0.2.0, engine 0.9, requires the engine modules `game`, `ui`, `loc` 0.2, `settings`, `input`, `session`
 - Code: `app/Flow.h` (`screens::Flow`), view models `app/Screens.h`, the chat line `view/Chat.h` (for your HUD view model)
 - Screens: `modules/screens/ui/{title,menu,join,lobby,loading,pause,results,message}.ui`, text `modules/screens/strings/<lang>.txt`
 
 Until engine 0.9.8 new projects got a copy of this code in `source/app/Flow.*` and `Screens.h` and the screens in `assets/ui/`. A project with that copy can keep it, or delete it and add this module (the calls are the same apart from the save and chat arguments below).
+
+## Designer surface
+
+System `screens`, a view system: composition turns the screen flow on and gives its numbers (engine docs/MODULES.md "Registered systems").
+
+| | |
+|---|---|
+| Attaches to | `kind Match` |
+| Numbers | `screens::Tuning`: `resultsSeconds`, `chatShowSeconds` (`screens::applyTuning` fills `FlowGame`) |
+| Rows | none |
+| Scene objects | none |
+| Events | none |
+| Actions | none |
+| UI bindings | the module's own `.ui` screens |
+| Rule conditions and effects | none |
+
+View code reads them with `runner.viewSettings<screens::Tuning>("screens")`. A composition mismatch is named by `screens` 0.1.2 and later.
 
 ## Adding
 

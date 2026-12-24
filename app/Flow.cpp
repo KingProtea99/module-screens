@@ -172,6 +172,7 @@ std::string Flow::endText(game::GameContext& ctx) const {
         return ctx.strings.format("reject.input", {{"host", ctx.strings.get(kInputKeys[static_cast<u32>(r.hostInput)])}});
     }
     case session::RejectReason::Crossplay: return ctx.strings.format("reject.crossplay", {{"host", r.hostPlatform}});
+    case session::RejectReason::Kicked: return ctx.strings.get("reject.kicked");
     case session::RejectReason::None: break;
     }
     return ctx.match.error();

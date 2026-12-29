@@ -12,7 +12,7 @@ struct ScreenFile {
     const char* about;
 };
 constexpr ScreenFile kFiles[] = {{"title", "the first screen, press any key"},        {"menu", "name, solo, host, join, settings"},    {"join", "rooms on this network, an address"},
-                                 {"lobby", "players, ready, one choice, chat"},       {"loading", "until everyone has loaded"},        {"pause", "Escape during a match"},
+                                 {"lobby", "players, ready, one choice, chat"},       {"players", "block, report, remove"},  {"loading", "until everyone has loaded"},        {"pause", "Escape during a match"},
                                  {"results", "ranking, then back to the lobby"},      {"message", "why the connection ended"}};
 
 using Lines = std::map<std::string, std::string>;

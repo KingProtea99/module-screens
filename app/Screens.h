@@ -56,6 +56,9 @@ MEALKIT_VIEWMODEL(LobbyVm) {
     MEALKIT_FIELD(bool, ready, false, "My ready (toggle)");
     MEALKIT_FIELD(bool, hasChoice, false, "There is something to pick in the lobby (FlowGame::choices)");
     MEALKIT_FIELD(mealkit::u32, choice, 0, "What I picked (select, FlowGame::choices index)");
+    MEALKIT_FIELD(bool, hasLocalPlayers, false, "Several can play on this PC (FlowGame::localPlayers)");
+    MEALKIT_FIELD(mealkit::u32, localPlayers, 0, "Players on this PC (select: 0 is one player)");
+    MEALKIT_FIELD(bool, needPads, false, "Several play on this PC: each further one needs a gamepad");
     MEALKIT_FIELD(bool, canStart, false, "Can start (everyone ready)");
     MEALKIT_FIELD(bool, waiting, false, "Waiting for the host to start");
     MEALKIT_FIELD(bool, needReady, false, "Host: waiting for everyone to be ready");

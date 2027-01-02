@@ -37,6 +37,8 @@ struct FlowGame {
     mealkit::u32 playerCount = 0;
     std::array<mealkit::u32, mealkit::session::kMaxPlayers> score{}; // results rows: one number per player
     bool lowestFirst = false;                                    // rank by the lowest score instead of the highest
+    // Nobody won (a co-op round that was lost): the rows keep their order and score, without places or "Winner"
+    bool noWinner = false;
 };
 
 // The game's saved values the flow reads and writes (point into the game's own save struct; nullptr = not saved)

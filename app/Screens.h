@@ -104,6 +104,7 @@ MEALKIT_STRUCT(ResultRowVm) {
     MEALKIT_FIELD(mealkit::u32, score, 0, "Score (the game's number, FlowGame::score)");
     MEALKIT_FIELD(bool, you, false, "Me");
     MEALKIT_FIELD(bool, winner, false, "First place");
+    MEALKIT_FIELD(bool, ranked, true, "The place is shown (not when nobody won)");
     MEALKIT_FIELD(mealkit::Color, color, {}, "Player color");
 };
 

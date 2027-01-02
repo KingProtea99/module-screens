@@ -6,7 +6,7 @@ engine 0.9
 title Screen flow
 summary Every screen around a match, from title to results
 category match
-features Title, menu, pause and results | Rooms by code, on the LAN, by address or over Steam | Lobby: ready, chat, block and report | Replace any screen with your own
+features Title, menu, pause and results | Rooms by code, LAN, address or Steam | Lobby: ready, chat, block and report | Replace any screen with your own
 summary.ko 타이틀부터 결과까지 매치에 필요한 모든 화면
 features.ko 타이틀, 메뉴, 일시 정지, 결과 | 방 코드, LAN, 주소, Steam으로 참가 | 준비, 채팅, 차단과 신고가 있는 로비 | 원하는 화면만 교체
 tags ui menu lobby multiplayer
